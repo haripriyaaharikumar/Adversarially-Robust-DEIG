@@ -44,3 +44,15 @@ Running the Code
 
     python plots_evalmetrics_adv_robs.py
 
+
+
+If you find this work useful, please cite this work:
+
+@inproceedings{harikumar2026robust,
+  title={Robust Bayesian decision making under adversarial uncertainty},
+  author={Harikumar, Haripriya and Katt, Sammie and Barlas, Yasir Zubayr and Kaski, Samuel},
+  booktitle={Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence},
+  pages={1983--2007},
+  year={2026}
+}
+
